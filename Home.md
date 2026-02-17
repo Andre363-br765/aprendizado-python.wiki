@@ -1,4 +1,3 @@
-Welcome to the aprendizado-python wiki!
 # 🐍 Introdução ao Python
 
 ## 🎯 1. Objetivo Geral
