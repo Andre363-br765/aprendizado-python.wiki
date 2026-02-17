@@ -70,4 +70,4 @@ Seu foco em simplicidade, boa legibilidade e comunidade ativa faz dela uma excel
 > “Python é poderoso o bastante para ser usado por profissionais e simples o bastante para ser aprendido em poucos dias.”  
 > — Guido van Rossum
 
-✍️ **Próxima aula:** [0.2 - configuração do ambiente](2_configuração_do_ambiente.md)
+**Próxima aula:** [0.2 – Configuração do ambiente](0.2-Configuracao-do-Ambiente)
