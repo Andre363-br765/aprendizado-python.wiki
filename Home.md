@@ -72,4 +72,4 @@ Seu foco em simplicidade, boa legibilidade e comunidade ativa faz dela uma excel
 
 ---
 
-**Próxima aula:** 0.2 – Configuração do ambiente
+**Próxima aula:** [0.2 – Configuração do ambiente](0.2-Configuracao-do-Ambiente)
