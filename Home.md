@@ -2,7 +2,7 @@ Bem vindo ao wiki aprendizado-python!
 
 ---
 
-# Aula 0 – Introdução ao Curso e Estrutura do Conteúdo
+# Introdução ao Curso e Estrutura do Conteúdo
 
 ## Estrutura
 
