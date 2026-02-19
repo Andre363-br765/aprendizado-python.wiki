@@ -8,7 +8,7 @@ Bem vindo ao wiki aprendizado-python!
 
 O curso está dividido em módulos e aulas sequenciais:
 
-* **Módulo 0 – Preparação do Ambiente**
+### **Módulo 0 – Preparação do Ambiente**
 
   * 0.1: História e origens do Python
   * 0.2: Configuração do ambiente de desenvolvimento
@@ -16,7 +16,7 @@ O curso está dividido em módulos e aulas sequenciais:
   * 0.4: Primeiro programa em Python
   * 0.5: Versionamento com Git e GitHub
 
-* **Módulo 1 – Conceitos Básicos de Python**
+### **Módulo 1 – Conceitos Básicos de Python**
 
   * 1.1: Tipos de dados básicos
   * 1.2: Variáveis e constantes
