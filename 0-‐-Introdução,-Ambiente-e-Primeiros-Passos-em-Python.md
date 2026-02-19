@@ -1,17 +1,4 @@
-Ótima ideia 👍
-Vou **refazer a Aula 0 inteira**, deixando:
-
-* 🧠 **menos repetitiva**
-* 🌊 **mais fluida**
-* 📘 **no padrão de Wiki**
-* 👶 **amigável para iniciantes**
-* 🧱 com progressão lógica clara (história → ambiente → prática → ferramentas)
-
-Abaixo está a **versão reescrita e organizada da Aula 0**, pronta para colar na **Wiki**.
-
----
-
-# 🌀 Aula 0 — Introdução, Ambiente e Primeiros Passos em Python
+# 🌀 Introdução, Ambiente e Primeiros Passos em Python
 
 > Nesta aula inicial, você vai entender **o que é Python**, **por que ele existe**, **como preparar o ambiente**, **como usar o terminal**, **como criar seu primeiro programa** e **como versionar seus códigos com Git e GitHub**.
 
@@ -317,14 +304,3 @@ Agora você já sabe:
 * Versionar projetos com Git e GitHub
 
 Você está oficialmente pronto para **começar a programar de verdade** 🚀🐍
-
----
-
-➡️ **Próxima aula:**
-👉 **Aula 1 — Conhecendo a Linguagem Python**
-
-Se quiser, no próximo passo posso:
-
-* padronizar **todas as aulas no mesmo estilo**
-* revisar linguagem para **nível iniciante absoluto**
-* ou transformar isso em **material didático PDF**
