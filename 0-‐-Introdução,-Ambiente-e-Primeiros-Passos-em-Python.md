@@ -1,10 +1,23 @@
-# Introdução, Ambiente e Primeiros Passos em Python
+Ótima ideia 👍
+Vou **refazer a Aula 0 inteira**, deixando:
+
+* 🧠 **menos repetitiva**
+* 🌊 **mais fluida**
+* 📘 **no padrão de Wiki**
+* 👶 **amigável para iniciantes**
+* 🧱 com progressão lógica clara (história → ambiente → prática → ferramentas)
+
+Abaixo está a **versão reescrita e organizada da Aula 0**, pronta para colar na **Wiki**.
+
+---
+
+# 🌀 Aula 0 — Introdução, Ambiente e Primeiros Passos em Python
 
 > Nesta aula inicial, você vai entender **o que é Python**, **por que ele existe**, **como preparar o ambiente**, **como usar o terminal**, **como criar seu primeiro programa** e **como versionar seus códigos com Git e GitHub**.
 
 ---
 
-## Visão Geral da Aula 0
+## 📌 Visão Geral da Aula 0
 
 Ao final desta aula, você será capaz de:
 
@@ -16,15 +29,15 @@ Ao final desta aula, você será capaz de:
 
 ---
 
-## 0.1 — Introdução ao Python
+## 🐍 0.1 — Introdução ao Python
 
-### Objetivo
+### 🎯 Objetivo
 
 Conhecer a origem do Python, sua filosofia e os principais motivos para utilizá-lo.
 
 ---
 
-### Origem do Python
+### 📜 Origem do Python
 
 O Python surgiu em **1989**, criado por **Guido van Rossum**, como um projeto pessoal durante o período de férias.
 
@@ -38,7 +51,7 @@ Python foi inspirado na linguagem **ABC**, que já tinha foco em iniciantes, mas
 
 ---
 
-### Filosofia da Linguagem
+### 💡 Filosofia da Linguagem
 
 Python foi projetado com alguns princípios claros:
 
@@ -51,7 +64,7 @@ Esses princípios tornaram o Python uma das linguagens mais populares do mundo.
 
 ---
 
-### Linha do Tempo Resumida
+### 🧭 Linha do Tempo Resumida
 
 * **1989** — Início do desenvolvimento
 * **1991** — Primeira versão pública (0.9.0)
@@ -61,7 +74,7 @@ Esses princípios tornaram o Python uma das linguagens mais populares do mundo.
 
 ---
 
-### Onde Python é Usado?
+### 🌍 Onde Python é Usado?
 
 Python é extremamente versátil:
 
@@ -75,7 +88,7 @@ Python é extremamente versátil:
 
 ---
 
-### Por que aprender Python?
+### ✅ Por que aprender Python?
 
 * Curva de aprendizado baixa
 * Multiplataforma
@@ -91,9 +104,9 @@ Python é extremamente versátil:
 
 ---
 
-## 0.2 — Configuração do Ambiente
+## 🛠️ 0.2 — Configuração do Ambiente
 
-### Objetivo
+### 🎯 Objetivo
 
 Preparar o computador para **escrever, executar e testar códigos em Python**.
 
@@ -131,7 +144,7 @@ python -V
 
 ---
 
-### IDE Recomendada: VS Code
+### 🧠 IDE Recomendada: VS Code
 
 Usaremos o **Visual Studio Code**, por ser:
 
@@ -293,3 +306,25 @@ Opções atuais:
 
 ---
 
+## ✅ Conclusão da Aula 0
+
+Agora você já sabe:
+
+* O que é Python e por que ele existe
+* Como configurar o ambiente
+* Usar terminal e pip
+* Criar seu primeiro programa
+* Versionar projetos com Git e GitHub
+
+Você está oficialmente pronto para **começar a programar de verdade** 🚀🐍
+
+---
+
+➡️ **Próxima aula:**
+👉 **Aula 1 — Conhecendo a Linguagem Python**
+
+Se quiser, no próximo passo posso:
+
+* padronizar **todas as aulas no mesmo estilo**
+* revisar linguagem para **nível iniciante absoluto**
+* ou transformar isso em **material didático PDF**
