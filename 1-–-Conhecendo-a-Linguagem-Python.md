@@ -1,4 +1,4 @@
-# 📘 Capítulo 1 – Fundamentos da Linguagem Python
+# Fundamentos da Linguagem Python
 
 Neste capítulo, você aprenderá os **conceitos fundamentais do Python**, incluindo tipos de dados, uso do modo interativo, variáveis, conversão de tipos e entrada/saída de dados.
 Esses conceitos formam a base para qualquer programa em Python.
