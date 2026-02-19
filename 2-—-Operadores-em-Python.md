@@ -1,4 +1,4 @@
-# 🧮 Aula 2 — Operadores em Python
+# Aula 2 — Operadores em Python
 
 Nesta aula, você vai aprender como o Python **realiza cálculos, comparações, atribuições e decisões lógicas** usando operadores.
 
@@ -6,7 +6,7 @@ Esses operadores são a base para criar **condições**, **regras** e **comporta
 
 ---
 
-## 📘 2.1 Operadores Aritméticos
+## 2.1 Operadores Aritméticos
 
 Os operadores aritméticos permitem realizar **cálculos matemáticos**.
 
@@ -50,7 +50,7 @@ print((10 - 5) * 2)    # 10
 
 ---
 
-## 🔍 2.2 Operadores de Comparação
+## 2.2 Operadores de Comparação
 
 Esses operadores comparam valores e retornam **True** ou **False**.
 
@@ -82,7 +82,7 @@ print(10 == "10")   # False
 
 ---
 
-## 💾 2.3 Operadores de Atribuição
+## 2.3 Operadores de Atribuição
 
 Servem para **definir ou atualizar** valores de variáveis.
 
@@ -121,7 +121,7 @@ lista += [3, 4]
 
 ---
 
-## 🔗 2.4 Operadores Lógicos
+## 2.4 Operadores Lógicos
 
 Permitem **combinar comparações**.
 
@@ -150,7 +150,7 @@ print(not saldo < saque)
 
 ---
 
-## 🧠 2.5 Operadores de Identidade
+## 2.5 Operadores de Identidade
 
 Comparam **se duas variáveis apontam para o mesmo objeto na memória**.
 
@@ -176,7 +176,7 @@ print(valor is None)
 
 ---
 
-## 📘 2.6 Operadores de Associação
+## 2.6 Operadores de Associação
 
 Usados para verificar se um elemento **está dentro** de uma sequência.
 
@@ -201,29 +201,3 @@ dados = {"nome": "Ana"}
 print("nome" in dados)  # verifica chave
 ```
 
----
-
-## ✅ Conclusão da Aula 2
-
-Agora você já sabe:
-
-* Fazer cálculos
-* Comparar valores
-* Atualizar variáveis
-* Criar condições lógicas
-* Verificar identidade e associação
-
-Esses operadores serão usados **o tempo todo** nas próximas aulas.
-
----
-
-✍️ **Próxima aula:**
-➡️ [Estruturas Condicionais — if, elif e else](../3_estrutura_condicional/1_Indentação_e_blocos_em_python.md)
-
----
-
-Se quiser, no próximo passo eu posso:
-
-* ✂️ deixar **ainda mais enxuta**
-* 📑 separar isso em **páginas menores**
-* 🧩 criar **exercícios práticos** logo após cada subaula
