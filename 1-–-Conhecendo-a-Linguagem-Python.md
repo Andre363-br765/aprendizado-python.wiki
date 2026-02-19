@@ -1,185 +1,261 @@
-# 1 – Conhecendo a Linguagem Python
+# 📘 Capítulo 1 – Fundamentos da Linguagem Python
 
-## Objetivo do Módulo
-
-Apresentar os **conceitos fundamentais da linguagem Python**, focando em tipos de dados, uso do modo interativo, variáveis, conversão de tipos e entrada/saída de informações.
-
-Este módulo serve como **base para todos os próximos conteúdos**.
+Neste capítulo, você aprenderá os **conceitos fundamentais do Python**, incluindo tipos de dados, uso do modo interativo, variáveis, conversão de tipos e entrada/saída de dados.
+Esses conceitos formam a base para qualquer programa em Python.
 
 ---
 
-## 📘 Conteúdos
+## 1. Objetivo Geral
 
-1. Tipos de dados básicos
-2. Modo interativo e funções úteis
-3. Variáveis e constantes
-4. Conversão de tipos (casting)
-5. Entrada e saída de dados
+Compreender como o Python representa informações, como manipulá-las corretamente e como interagir com o usuário, utilizando recursos básicos e essenciais da linguagem.
 
 ---
 
-## 📚 Índice das Aulas
+## 2. Tipos de Dados em Python
 
-| Aula | Título                    | Conteúdo Principal                       |
-| ---- | ------------------------- | ---------------------------------------- |
-| 1.1  | 🧩 Tipos de Dados Básicos | `int`, `float`, `str`, `bool` e `type()` |
-| 1.2  | 💬 Modo Interativo        | Uso do terminal e função `dir()`         |
-| 1.3  | 📦 Variáveis e Constantes | Mutabilidade, convenções e boas práticas |
-| 1.4  | 🔄 Conversão de Tipos     | `int()`, `float()`, `str()`, `bool()`    |
-| 1.5  | 🖥️ Entrada e Saída       | `print()`, `input()`, `sep` e `end`      |
+### 2.1 O que são Tipos de Dados?
 
----
+Os **tipos de dados** definem:
 
-## 🧩 Aula 1.1 – Tipos de Dados Básicos
+* que tipo de informação um valor representa
+* quais operações podem ser realizadas com esse valor
 
-### Tipos principais
+Em Python, **tudo é um objeto**, e todo objeto pertence a um tipo.
 
-| Tipo      | Exemplo         | Descrição       |
-| --------- | --------------- | --------------- |
-| `int`     | `10`            | Número inteiro  |
-| `float`   | `3.14`          | Número decimal  |
-| `complex` | `2 + 3j`        | Número complexo |
-| `bool`    | `True`, `False` | Lógico          |
-| `str`     | `"Olá, mundo!"` | Texto           |
+Exemplos:
 
-💡 Use `type(valor)` para identificar o tipo de um dado.
+* números permitem operações matemáticas
+* textos representam caracteres e palavras
+* coleções armazenam múltiplos valores
 
 ---
 
-## 💬 Aula 1.2 – Modo Interativo e Ferramentas Úteis
+### 2.2 Tipos Numéricos e Lógicos
 
-O **modo interativo** permite testar comandos rapidamente sem criar arquivos.
+| Tipo      | Exemplo         | Descrição         |
+| --------- | --------------- | ----------------- |
+| `int`     | `10`, `-5`      | Números inteiros  |
+| `float`   | `3.14`, `-2.5`  | Números decimais  |
+| `complex` | `2+3j`          | Números complexos |
+| `bool`    | `True`, `False` | Valores lógicos   |
 
-Pode ser acessado por:
+---
 
-* Terminal → `python` ou `python3`
-* IDLE
-* `python -i arquivo.py`
+### 2.3 Texto (Strings)
 
-### Função útil: `dir()`
+| Tipo  | Exemplo    | Descrição            |
+| ----- | ---------- | -------------------- |
+| `str` | `"Python"` | Cadeia de caracteres |
+
+---
+
+### 2.4 Coleções de Dados
+
+| Tipo        | Exemplo              | Descrição              |
+| ----------- | -------------------- | ---------------------- |
+| `list`      | `[1, 2, 3]`          | Sequência mutável      |
+| `tuple`     | `(1, 2, 3)`          | Sequência imutável     |
+| `range`     | `range(5)`           | Sequência numérica     |
+| `dict`      | `{"nome": "Ana"}`    | Pares chave–valor      |
+| `set`       | `{1, 2, 3}`          | Conjunto sem repetição |
+| `frozenset` | `frozenset([1,2,3])` | Conjunto imutável      |
+
+---
+
+### 2.5 Tipos para Manipulação de Bytes
+
+| Tipo         | Exemplo              | Descrição        |
+| ------------ | -------------------- | ---------------- |
+| `bytes`      | `b"Python"`          | Bytes imutáveis  |
+| `bytearray`  | `bytearray([1,2])`   | Bytes mutáveis   |
+| `memoryview` | `memoryview(b"abc")` | Acesso à memória |
+
+---
+
+### 2.6 Verificando o Tipo de um Valor
+
+```python
+print(type("Python"))
+print(type(10))
+print(type(3.14))
+print(type([1, 2, 3]))
+```
+
+---
+
+## 3. Modo Interativo do Python (REPL)
+
+O **modo interativo** permite testar comandos e ideias rapidamente.
+
+Para iniciar:
+
+```bash
+python
+```
+
+Quando aparecer:
+
+```python
+>>>
+```
+
+Você pode testar expressões:
+
+```python
+>>> 10 + 5
+15
+>>> print("Olá, Python!")
+```
+
+Esse modo é ideal para:
+
+* testar funções
+* entender tipos
+* experimentar conversões
+
+---
+
+### 3.1 Explorando Objetos com `dir()` e `help()`
 
 ```python
 texto = "Python"
-print(dir(texto))
+dir(texto)
+help(str.upper)
 ```
 
-Mostra métodos e atributos disponíveis para um objeto, facilitando a exploração da linguagem.
+Essas funções ajudam a **descobrir o que é possível fazer** com cada tipo de dado.
 
 ---
 
-## 📦 Aula 1.3 – Variáveis e Constantes
+## 4. Variáveis e Constantes
 
-### Variáveis
+### 4.1 O que são Variáveis?
 
-Armazenam valores que podem mudar:
+Variáveis são **nomes que armazenam valores** e podem mudar durante a execução.
 
 ```python
 nome = "Ana"
 idade = 20
 altura = 1.65
+ativo = True
 ```
 
-### Constantes (convenção)
+---
 
-Valores que não devem ser alterados:
+### 4.2 Alterando Valores
+
+```python
+idade = 21
+nome = "Leo"
+```
+
+---
+
+### 4.3 Constantes (por convenção)
+
+Python não possui constantes reais, mas usamos **nomes em MAIÚSCULAS**:
 
 ```python
 PI = 3.14159
-TAXA = 0.05
+MAX_USUARIOS = 1000
+BRAZILIAN_STATES = ["RS", "SP", "RJ"]
 ```
-
-### Boas práticas
-
-* Use nomes claros (`idade_usuario`)
-* Não sobrescreva palavras reservadas
-* Constantes em MAIÚSCULAS
 
 ---
 
-## 🔄 Aula 1.4 – Conversão de Tipos (Casting)
+### 4.4 Boas Práticas
+
+* Use nomes descritivos
+* Constantes em MAIÚSCULAS
+* Evite nomes genéricos (`x`, `y`)
+* Mantenha o tipo consistente
+
+---
+
+## 5. Conversão de Tipos (Casting)
+
+Conversão de tipos é transformar um valor de um tipo em outro.
+
+Funções principais:
 
 ```python
-int(3.14)
+int()
+float()
+str()
+bool()
+```
+
+---
+
+### 5.1 Exemplos de Conversão
+
+```python
+int(3.9)
 float("10.5")
 str(100)
-bool(0)
-```
-
-### Divisão
-
-```python
-100 / 2   # divisão normal (float)
-100 // 2  # divisão inteira
+bool("")
 ```
 
 ---
 
-## 🖥️ Aula 1.5 – Funções de Entrada e Saída
-
-### Saída com `print()`
+### 5.2 Divisão Normal vs Inteira
 
 ```python
-print("Nome:", nome)
+100 / 2   # 50.0
+100 // 2  # 50
+```
+
+---
+
+## 6. Entrada e Saída de Dados
+
+### 6.1 Saída com `print()`
+
+```python
+print("Olá, mundo!")
 print(f"Idade: {idade}")
 ```
 
-### Parâmetros úteis
+Parâmetros úteis:
 
-| Parâmetro | Função         |
-| --------- | -------------- |
-| `sep`     | Separador      |
-| `end`     | Final da linha |
+* `sep`
+* `end`
 
-### Entrada com `input()`
+---
+
+### 6.2 Entrada com `input()`
 
 ```python
+nome = input("Digite seu nome: ")
 idade = int(input("Digite sua idade: "))
 ```
 
-⚠️ `input()` sempre retorna **string**.
+⚠️ Tudo que vem do `input()` é **string**, e precisa ser convertido quando necessário.
 
 ---
 
-## 📘 Resumo Geral
+## 7. Exemplo Integrado
 
-| Tema            | Conceito                       |
-| --------------- | ------------------------------ |
-| Tipos de dados  | Formas de armazenar informação |
-| Modo interativo | Testes rápidos                 |
-| Variáveis       | Valores mutáveis               |
-| Constantes      | Valores fixos                  |
-| Casting         | Conversão de tipos             |
-| Entrada/Saída   | Comunicação com usuário        |
+```python
+def exemplo_completo():
+    nome = input("Nome: ")
+    idade = int(input("Idade: "))
+    print(f"{nome} tem {idade} anos")
 
----
-
-## ✅ Boas Práticas Gerais
-
-* Use nomes claros
-* Converta tipos antes de cálculos
-* Prefira **f-strings**
-* Teste ideias no modo interativo
-
-A linguagem Python é mantida pela **Python Software Foundation**, com foco em simplicidade, legibilidade e produtividade.
+if __name__ == "__main__":
+    exemplo_completo()
+```
 
 ---
 
-**Próxima aula:**
-[2.1 – Operações Aritméticas](../2_operacoes/1_operacoes_aritmeticas.md)
+## 8. Conclusão
 
----
+Neste capítulo, você aprendeu:
 
-### ✔️ Observação final
+* como o Python representa dados
+* como explorar objetos
+* como usar variáveis e constantes
+* como converter tipos
+* como interagir com o usuário
 
-Essa estrutura ficou **perfeita para Wiki**:
-
-* leitura rápida
-* consulta fácil
-* sem excesso de teoria
-* ótima para iniciantes reais
-
-Se quiser, posso:
-
-* condensar o **Módulo 2** no mesmo estilo
-* criar um **sumário geral do Wiki**
-* ou transformar isso num **curso navegável por links**
+A linguagem Python, mantida pela **Python Software Foundation**, foi projetada para tornar esses conceitos simples, legíveis e acessíveis.
