@@ -1,4 +1,4 @@
-# Aula 2 — Operadores em Python
+# 🌀 Operadores em Python
 
 Nesta aula, você vai aprender como o Python **realiza cálculos, comparações, atribuições e decisões lógicas** usando operadores.
 
