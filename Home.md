@@ -1,14 +1,10 @@
 Bem vindo ao wiki aprendizado-python!
 
-# Aula 0 – Introdução ao Curso e Estrutura do Conteúdo
-
-## 1. Objetivo Geral
-
-Apresentar a **organização do curso**, explicar como navegar pelo material, e preparar o aluno para iniciar o estudo de Python de forma eficiente.
-
 ---
 
-## 2. Estrutura do Curso
+# Aula 0 – Introdução ao Curso e Estrutura do Conteúdo
+
+## Estrutura
 
 O curso está dividido em módulos e aulas sequenciais:
 
@@ -19,5 +15,15 @@ O curso está dividido em módulos e aulas sequenciais:
   * 0.3: Terminal e comandos básicos
   * 0.4: Primeiro programa em Python
   * 0.5: Versionamento com Git e GitHub
+
+* **Módulo 1 – Conceitos Básicos de Python**
+
+  * 1.1: Tipos de dados básicos
+  * 1.2: Variáveis e constantes
+  * 1.3: Conversão de tipos
+  * 1.4: Entrada e saída de dados
+  * 1.5: Funções e modularização
+
+---
 
 **Próxima aula:** [0.1 – Introdução ao Python](0.1-–-Introdução-ao-Python)
